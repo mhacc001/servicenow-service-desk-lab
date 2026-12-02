@@ -11,12 +11,12 @@ The tickets are lab scenarios, modeled on the requests I handled as first point 
 | Area | What is in the instance |
 |---|---|
 | **Queues** | 3 assignment groups: Service Desk L1, Desktop Support L2, Network & Access L2 |
-| **Routing** | 7 assignment rules: access, collaboration tools, security, software and service requests go to L1; hardware to Desktop L2; network to Network & Access L2. All 20 tickets were routed automatically, none by hand |
+| **Routing** | 8 assignment rules: access, collaboration tools, security, software, inquiry and service requests go to L1; hardware to Desktop L2; network to Network & Access L2. All 20 tickets were routed automatically, none by hand |
 | **Priority** | Impact × urgency sets the priority: 1 P1, 4 P2, 3 P3, 12 P4 |
 | **SLAs** | Response and resolution SLA timers on every ticket (40 timers), e.g. P1 response 15 min / resolution 1 hour |
 | **Incidents** | 20 worked tickets: triage note, assignment, work notes, resolution code and notes. 17 resolved, 3 still open the way a real queue looks (1 in progress, 1 on hold for a vendor part, 1 on hold for manager approval) |
 | **Service catalog** | Standard Laptop request for a new starter: request → manager approval → department head approval → Procurement task → Field Services setup task → closed complete |
-| **Knowledge** | 5 articles written from real fixes, submitted for review, approved and published; tickets reference the article used |
+| **Knowledge** | 5 articles written from common L1 fixes, submitted for review, approved and published; tickets reference the article used |
 | **Reports** | Incidents by category, by queue, by priority, by state and by resolution code |
 
 ## The P1: member portal down for everyone
