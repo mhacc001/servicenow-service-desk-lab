@@ -1,0 +1,267 @@
+{
+ "groups": [
+  {
+   "name": "Service Desk L1",
+   "description": "First-level support: first contact, triage, quick fixes, escalation"
+  },
+  {
+   "name": "Desktop Support L2",
+   "description": "Hardware, imaging, printers and on-site device work"
+  },
+  {
+   "name": "Network & Access L2",
+   "description": "VPN, Wi-Fi, firewall and account/access issues that L1 cannot close"
+  }
+ ],
+ "incidents": [
+  {
+   "short": "Locked out of account after password expiry",
+   "cat": "access",
+   "sub": "account_lockout",
+   "impact": 2,
+   "urgency": 1,
+   "channel": "phone",
+   "triage": "Triage: contacted caller, confirmed the issue and impact. Following knowledge article: Reset a locked or expired account password.",
+   "res": "Verified identity (employee ID + manager), unlocked account, set temporary password, user signed in while on the call; enrolled user in self-service password reset",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "MFA prompt not arriving on new phone",
+   "cat": "access",
+   "sub": "mfa_issue",
+   "impact": 3,
+   "urgency": 2,
+   "channel": "phone",
+   "triage": "Triage: contacted caller, confirmed the issue and impact. Following knowledge article: Move multi-factor authentication to a new phone.",
+   "res": "Verified identity, removed old authenticator device, user re-registered the app on the new phone, test sign-in OK",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Outlook stuck on 'Trying to connect'",
+   "cat": "collaboration_tools",
+   "sub": "email",
+   "impact": 3,
+   "urgency": 2,
+   "channel": "email",
+   "triage": "Triage: contacted caller, confirmed the issue and impact. Following knowledge article: Fix Outlook stuck on Trying to connect.",
+   "res": "Webmail worked so issue was local; cleared cached Office credentials, rebuilt Outlook profile, mailbox synced",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Shared mailbox not showing in Outlook",
+   "cat": "collaboration_tools",
+   "sub": "email",
+   "impact": 3,
+   "urgency": 3,
+   "channel": "email",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "Confirmed Full Access permission on the shared mailbox; automapping not applied yet, added the mailbox manually as a fallback",
+   "code": "Workaround provided"
+  },
+  {
+   "short": "Printer on 2nd floor printing blank pages",
+   "cat": "hardware",
+   "sub": "printer",
+   "impact": 2,
+   "urgency": 2,
+   "channel": "walk-in",
+   "triage": "Triage: contacted caller, confirmed the issue and impact. Following knowledge article: Printer prints blank or faded pages.",
+   "res": "Printer test page also blank = hardware. Desktop Support replaced empty toner and cleaned the drum; test page and user job OK",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Cannot add network printer on new laptop",
+   "cat": "hardware",
+   "sub": "printer",
+   "impact": 3,
+   "urgency": 3,
+   "channel": "self-service",
+   "triage": "Triage: contacted caller, confirmed the issue and impact. Following knowledge article: Printer prints blank or faded pages.",
+   "res": "Printer not published to the new laptop; added it by IP address with the universal driver, test page OK",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Laptop very slow after Windows update",
+   "cat": "hardware",
+   "sub": "laptop_desktop",
+   "impact": 3,
+   "urgency": 2,
+   "channel": "phone",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "Update was stuck waiting for a restart; completed the restart, disabled 6 unneeded startup apps, disk usage back to normal",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Docking station: external monitors not detected",
+   "cat": "hardware",
+   "sub": "monitor",
+   "impact": 3,
+   "urgency": 2,
+   "channel": "walk-in",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "Updated dock firmware and display driver; both external monitors detected after reboot",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "VPN connects then drops after 2 minutes",
+   "cat": "network",
+   "sub": "vpn",
+   "impact": 2,
+   "urgency": 2,
+   "channel": "phone",
+   "triage": "Triage: contacted caller, confirmed the issue and impact. Following knowledge article: VPN keeps disconnecting.",
+   "res": "Same drop on phone hotspot, so not home Wi-Fi; VPN client was 2 versions behind, upgraded, connection stable for 1 hour",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "No internet at front desk PC",
+   "cat": "network",
+   "sub": "connectivity",
+   "impact": 2,
+   "urgency": 1,
+   "channel": "walk-in",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "On site: network cable unplugged at the wall port after cleaning; reconnected, link up, user back online in 10 minutes",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Teams microphone not working in calls",
+   "cat": "collaboration_tools",
+   "sub": "video_conference",
+   "impact": 3,
+   "urgency": 2,
+   "channel": "chat",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "Teams was using the laptop's built-in mic; set the headset as default input, test call OK",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Excel file opens read-only for everyone",
+   "cat": "collaboration_tools",
+   "sub": "file_sharing",
+   "impact": 3,
+   "urgency": 3,
+   "channel": "email",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "File was still open in another user's session; that user closed it, file editable again. Advised co-authoring from SharePoint",
+   "code": "Workaround provided"
+  },
+  {
+   "short": "Projector in conference room shows no signal",
+   "cat": "hardware",
+   "sub": "monitor",
+   "impact": 2,
+   "urgency": 1,
+   "channel": "phone",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "On site before the meeting: wrong input source and a loose HDMI cable; reseated cable and set input, presentation started on time",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Suspicious email reported by user (possible phishing)",
+   "cat": "security",
+   "sub": "phishing",
+   "impact": 2,
+   "urgency": 1,
+   "channel": "email",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "User did not click or enter credentials; reported the message to security, sender blocked and message removed from all mailboxes; thanked the user for reporting",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Leaver: disable account and collect laptop",
+   "cat": "access",
+   "sub": "profile_update",
+   "impact": 3,
+   "urgency": 2,
+   "channel": "self-service",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "Blocked sign-in, removed group memberships, reclaimed licence; laptop returned and logged",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Member portal login error for all users",
+   "cat": "software",
+   "sub": "application_error",
+   "impact": 1,
+   "urgency": 1,
+   "channel": "phone",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "P1: a plugin update broke the login page for everyone. Rolled back the plugin, logins restored, update to be retested before reapplying",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Cannot install approved software without admin rights",
+   "cat": "software",
+   "sub": "installation",
+   "impact": 3,
+   "urgency": 3,
+   "channel": "self-service",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "res": "Installed the approved package remotely; user keeps a standard account (no local admin)",
+   "code": "Resolved – Permanent Fix Applied"
+  },
+  {
+   "short": "Wi-Fi in meeting room drops during calls",
+   "cat": "network",
+   "sub": "wireless",
+   "impact": 2,
+   "urgency": 2,
+   "channel": "phone",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "open": {
+    "work_notes": "Drops happen at the same times each day when the room is full. Checking access point load and channel; caller asked to use the wired port for important calls meanwhile."
+   }
+  },
+  {
+   "short": "Keyboard keys not responding",
+   "cat": "hardware",
+   "sub": "laptop_desktop",
+   "impact": 3,
+   "urgency": 3,
+   "channel": "walk-in",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "open": {
+    "state": "3",
+    "hold_reason": "4",
+    "work_notes": "Tested with a spare USB keyboard: works, so the laptop keyboard itself is faulty. Under warranty, part ordered from vendor. Caller using the spare keyboard meanwhile."
+   }
+  },
+  {
+   "short": "New starter needs access to shared drive",
+   "cat": "access",
+   "sub": "profile_update",
+   "impact": 3,
+   "urgency": 3,
+   "channel": "email",
+   "triage": "Triage: contacted caller, confirmed the issue and impact.",
+   "open": {
+    "state": "3",
+    "hold_reason": "1",
+    "work_notes": "Access to a department share needs manager approval. Emailed the manager for approval; will add the user to the group once approved."
+   }
+  }
+ ],
+ "kb": [
+  {
+   "title": "Reset a locked or expired account password",
+   "body": "<p><b>Symptoms:</b> user cannot sign in, sees 'account locked' or 'password expired'.</p><ol><li>Verify the caller's identity (employee ID + manager name) before any change.</li><li>Unlock the account and set a temporary password that must be changed at next sign-in.</li><li>Stay on the line until the user signs in.</li><li>Offer self-service password reset enrollment so it does not happen again.</li></ol><p><b>Escalate</b> to Network &amp; Access L2 if the account locks again within 10 minutes (possible attack or saved old password on a device).</p>"
+  },
+  {
+   "title": "Move multi-factor authentication to a new phone",
+   "body": "<p><b>Symptoms:</b> user changed phone and no longer receives MFA prompts.</p><ol><li>Verify identity.</li><li>Remove the old authenticator device from the user's account.</li><li>Have the user sign in and register the authenticator app on the new phone.</li><li>Test one sign-in with the user.</li></ol>"
+  },
+  {
+   "title": "Fix Outlook stuck on Trying to connect",
+   "body": "<ol><li>Check webmail: if webmail works, the problem is local.</li><li>Close Outlook, clear saved Office credentials in Credential Manager.</li><li>Reopen and sign in again.</li><li>If still stuck, create a new Outlook profile from Control Panel &gt; Mail.</li></ol><p>Escalate if webmail also fails (service issue).</p>"
+  },
+  {
+   "title": "Printer prints blank or faded pages",
+   "body": "<ol><li>Check toner or ink level from the printer panel.</li><li>Print the printer's own test page: if blank too, it is hardware (toner/drum) - escalate to Desktop Support L2.</li><li>If the test page is fine, reinstall the driver on the user's PC or add the printer by IP.</li></ol>"
+  },
+  {
+   "title": "VPN keeps disconnecting",
+   "body": "<ol><li>Check the VPN client version against the approved version and update if older.</li><li>Test on another network (phone hotspot) to rule out home Wi-Fi.</li><li>Collect the client log and the time of the drop.</li><li>Escalate to Network &amp; Access L2 with the log if it still drops.</li></ol>"
+  }
+ ]
+}
